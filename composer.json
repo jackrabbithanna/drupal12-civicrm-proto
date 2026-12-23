@@ -55,7 +55,7 @@
         "drupal/core-recommended": "12.x-dev",
         "drupal/olivero": "^2.0",
         "drupal/text_with_summary": "^1.0",
-        "drush/drush": "14.x-dev",
+        "drush/drush": "^15",
         "mglaman/composer-drupal-lenient": "^2.0"
     },
     "conflict": {
@@ -177,7 +177,9 @@
     "require-dev": {
         "dealerdirect/phpcodesniffer-composer-installer": "^1.2",
         "drupal/coder": "^9.0",
-        "drupal/search_api": "^1.42",
+        "drupal/fullcalendar_view": "^7.0@alpha",
+        "drupal/metatag": "^2.2",
+        "drupal/search_api": "^1.44",
         "phpcompatibility/php-compatibility": "^10.0@alpha",
         "phpstan/extension-installer": "^1.4",
         "phpstan/phpstan": "^2.2",
